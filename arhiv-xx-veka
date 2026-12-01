@@ -1,0 +1,1024 @@
+```html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>«Феномен Лаборатории № 14»: гематологическая аномалия 1943 года и скрытый механизм операции «Чечевица» — Архивы XX века: наука и госбезопасность</title>
+  <meta name="description" content="А. В. Корнилов. «Феномен Лаборатории № 14»: гематологическая аномалия 1943 года и скрытый механизм операции «Чечевица». Альманах «Архивы XX века: наука и госбезопасность», вып. 11 (2024), с. 42–58." />
+
+  <!-- Google Fonts: PT Serif для текстов и заголовков, PT Sans и Inter для интерфейса -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=PT+Sans:ital,wght@0,400;0,700;1,400&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#16253b',
+            navyDark: '#0f1a2b',
+            burgundy: '#7c1d2a',
+            burgundyHover: '#611520',
+            pageBg: '#f4f5f7',
+            borderGray: '#dde2e8',
+          },
+          fontFamily: {
+            serif: ['"PT Serif"', 'Georgia', 'Times New Roman', 'serif'],
+            sans: ['"PT Sans"', 'Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background-color: #f4f5f7;
+      color: #1f2937;
+      font-family: 'PT Sans', 'Inter', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+    }
+    .article-prose p {
+      font-family: 'PT Serif', Georgia, serif;
+      font-size: 1.075rem;
+      line-height: 1.82;
+      color: #1e242b;
+      margin-bottom: 1.15rem;
+      text-align: justify;
+      hyphens: auto;
+    }
+    .article-prose h2 {
+      font-family: 'PT Serif', Georgia, serif;
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: #16253b;
+      margin-top: 1.75rem;
+      margin-bottom: 0.75rem;
+      line-height: 1.35;
+    }
+    .article-prose ul {
+      font-family: 'PT Serif', Georgia, serif;
+      font-size: 1.05rem;
+      line-height: 1.78;
+      color: #1e242b;
+      margin-bottom: 1.25rem;
+      padding-left: 1.35rem;
+      list-style-type: disc;
+    }
+    .article-prose li {
+      margin-bottom: 0.75rem;
+      text-align: justify;
+    }
+    @media (max-width: 640px) {
+      .article-prose p,
+      .article-prose li {
+        text-align: left;
+        font-size: 1.02rem;
+        line-height: 1.72;
+      }
+    }
+    /* Стили для аккуратной печати и сохранения в PDF */
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+      }
+      header, nav, aside, footer, .no-print {
+        display: none !important;
+      }
+      main {
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      .print-card {
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+      }
+      .print-header-only {
+        display: block !important;
+        border-bottom: 2px solid #16253b;
+        padding-bottom: 8px;
+        margin-bottom: 16px;
+        font-size: 11px;
+        color: #4b5563;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- Верхняя академическая шапка -->
+  <header class="bg-navy text-white border-b-4 border-burgundy">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-5">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+        <!-- Логотип и название журнала -->
+        <button type="button" onclick="navigateTo('article', 'lab14')" class="flex items-center gap-3.5 text-left group focus:outline-none">
+          <div class="shrink-0 w-12 h-12 sm:w-14 sm:h-14 rounded bg-white/5 border border-white/20 flex items-center justify-center p-1.5">
+            <!-- Строгая SVG-эмблема архива -->
+            <svg viewBox="0 0 64 64" class="w-full h-full text-white" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="6" y="8" width="52" height="48" rx="2" stroke="currentColor" stroke-width="2.2" />
+              <line x1="12" y1="18" x2="52" y2="18" stroke="#c89d66" stroke-width="2" />
+              <path d="M18 46V24M32 46V24M46 46V24" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" />
+              <line x1="12" y1="48" x2="52" y2="48" stroke="currentColor" stroke-width="2.4" />
+              <circle cx="32" cy="13" r="2.2" fill="#c89d66" />
+            </svg>
+          </div>
+          <div>
+            <div class="font-serif text-base sm:text-xl md:text-2xl font-bold tracking-wide leading-tight group-hover:text-gray-200 transition-colors">
+              АРХИВЫ XX ВЕКА: НАУКА И ГОСБЕЗОПАСНОСТЬ
+            </div>
+            <div class="text-xs sm:text-sm text-gray-300 mt-1 font-sans">
+              Рецензируемый научно-исторический альманах · ISSN 2411-894X · Выходит с 2011 года
+            </div>
+          </div>
+        </button>
+
+        <!-- Правый информационный блок в шапке (десктоп) -->
+        <div class="hidden lg:flex flex-col items-end text-xs text-gray-300 shrink-0">
+          <span class="uppercase tracking-wider text-gray-400">Открытый доступ · Open Access</span>
+          <span class="mt-1 font-medium text-white">Выпуск № 11 (2024) · Москва</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Панель навигации и поиска -->
+    <nav class="bg-navyDark border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-col md:flex-row md:items-center md:justify-between gap-2.5">
+        <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+          <button type="button" id="nav-issue" onclick="navigateTo('issue')" class="nav-btn px-3 py-1.5 rounded text-sm font-medium text-gray-200 hover:bg-white/10 transition-colors">
+            Выпуск № 11 (2024)
+          </button>
+          <button type="button" id="nav-archive" onclick="navigateTo('archive')" class="nav-btn px-3 py-1.5 rounded text-sm font-medium text-gray-200 hover:bg-white/10 transition-colors">
+            Архив номеров
+          </button>
+          <button type="button" id="nav-editorial" onclick="navigateTo('editorial')" class="nav-btn px-3 py-1.5 rounded text-sm font-medium text-gray-200 hover:bg-white/10 transition-colors">
+            Редколлегия
+          </button>
+        </div>
+
+        <!-- Поиск по статьям -->
+        <form onsubmit="handleSearchSubmit(event)" class="relative w-full md:w-72 lg:w-80">
+          <input
+            type="search"
+            id="search-input"
+            placeholder="Поиск по статьям, авторам, УДК..."
+            oninput="handleLiveSearch(this.value)"
+            class="w-full rounded bg-white/10 border border-white/20 text-white placeholder-gray-300 text-sm pl-3.5 pr-9 py-1.5 focus:outline-none focus:bg-white focus:text-gray-900 focus:placeholder-gray-500 transition-colors"
+          />
+          <button type="submit" aria-label="Найти" class="absolute right-2.5 top-1/2 -translate-y-1/2 text-gray-300 hover:text-white">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M21 21l-4.35-4.35" stroke-linecap="round" />
+            </svg>
+          </button>
+        </form>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Хлебные крошки -->
+  <div class="bg-white border-b border-borderGray no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5">
+      <div id="breadcrumbs" class="text-xs sm:text-sm text-gray-500 flex flex-wrap items-center gap-1.5"></div>
+    </div>
+  </div>
+
+  <!-- Основной контент + Правый сайдбар -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-start">
+      <!-- Левая основная колонка -->
+      <section id="main-content" class="lg:col-span-8 min-w-0"></section>
+
+      <!-- Правая академическая колонка (сайдбар) -->
+      <aside class="lg:col-span-4 space-y-6 no-print">
+        <!-- Карточка выпуска № 11 -->
+        <div class="bg-white border border-borderGray rounded-lg p-5 shadow-sm">
+          <div class="flex items-start gap-4">
+            <!-- Мини-обложка альманаха -->
+            <div class="shrink-0 w-20 h-28 rounded bg-navy text-white p-2 flex flex-col justify-between border border-navyDark shadow-sm">
+              <div class="border-b border-burgundy pb-1 text-[7px] uppercase tracking-wider text-gray-300 leading-tight">
+                Архивы XX века
+              </div>
+              <div class="font-serif text-[10px] font-bold leading-tight text-center">
+                Вып. 11
+              </div>
+              <div class="text-[7px] text-gray-300 text-center border-t border-white/15 pt-1">
+                2024 · Москва
+              </div>
+            </div>
+            <div class="min-w-0">
+              <div class="text-xs uppercase tracking-wider text-burgundy font-semibold">Текущий номер</div>
+              <h3 class="font-serif text-base font-bold text-navy mt-0.5 leading-snug">
+                Выпуск № 11 (2024)
+              </h3>
+              <p class="text-xs text-gray-600 mt-1.5 leading-relaxed">
+                Специальный выпуск: ведомственные архивы, наука и безопасность 1938–1944 гг.
+              </p>
+              <button type="button" onclick="navigateTo('issue')" class="mt-2.5 text-xs font-semibold text-burgundy hover:underline">
+                Оглавление выпуска →
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Другие материалы выпуска -->
+        <div class="bg-white border border-borderGray rounded-lg p-5 shadow-sm">
+          <h3 class="font-serif text-base font-bold text-navy pb-2.5 border-b border-borderGray">
+            Материалы выпуска № 11
+          </h3>
+          <ul id="sidebar-articles" class="mt-3 divide-y divide-gray-100"></ul>
+        </div>
+
+        <!-- Популярное за месяц -->
+        <div class="bg-white border border-borderGray rounded-lg p-5 shadow-sm">
+          <h3 class="font-serif text-base font-bold text-navy pb-2.5 border-b border-borderGray">
+            Популярное за месяц
+          </h3>
+          <ol id="sidebar-popular" class="mt-3 space-y-3"></ol>
+        </div>
+
+        <!-- Индексация -->
+        <div class="bg-white border border-borderGray rounded-lg p-5 shadow-sm">
+          <h3 class="font-serif text-base font-bold text-navy pb-2.5 border-b border-borderGray">
+            Индексация и базы данных
+          </h3>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded bg-pageBg border border-borderGray text-xs font-semibold text-navy">РИНЦ</span>
+            <span class="px-2.5 py-1 rounded bg-pageBg border border-borderGray text-xs font-semibold text-navy">Crossref DOI</span>
+            <span class="px-2.5 py-1 rounded bg-pageBg border border-borderGray text-xs font-semibold text-navy">CyberLeninka</span>
+            <span class="px-2.5 py-1 rounded bg-pageBg border border-borderGray text-xs font-semibold text-navy">Кибер-архив</span>
+          </div>
+          <p class="text-xs text-gray-500 mt-3 leading-relaxed">
+            Все публикации проходят двойное слепое рецензирование и депонируются в системе открытого архивного доступа.
+          </p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Футер -->
+  <footer class="bg-navy text-gray-300 border-t-4 border-burgundy mt-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 text-xs">
+        <div>
+          <div class="font-serif text-sm font-bold text-white">
+            © 2011–2026 Альманах «Архивы XX века: наука и госбезопасность». Все права защищены.
+          </div>
+          <div class="text-gray-400 mt-1">
+            Свидетельство о регистрации СМИ Эл № ФС77-61409 · ISSN 2411-894X (Online) · Издатель: Центр изучения ведомственных архивов
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-4 text-gray-300">
+          <button type="button" onclick="navigateTo('issue')" class="hover:text-white">Выпуск № 11</button>
+          <button type="button" onclick="navigateTo('archive')" class="hover:text-white">Архив</button>
+          <button type="button" onclick="navigateTo('editorial')" class="hover:text-white">Редколлегия</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Модальное окно: Цитировать по ГОСТ -->
+  <div id="cite-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/50 p-4 no-print" role="dialog" aria-modal="true" aria-labelledby="cite-modal-title">
+    <div class="bg-white rounded-lg border border-borderGray shadow-xl max-w-xl w-full p-5 sm:p-6">
+      <div class="flex items-center justify-between pb-3 border-b border-borderGray">
+        <h3 id="cite-modal-title" class="font-serif text-lg font-bold text-navy">
+          Библиографическая ссылка (ГОСТ Р 7.0.5–2008)
+        </h3>
+        <button type="button" onclick="closeCiteModal()" class="text-gray-400 hover:text-gray-700 p-1 rounded" aria-label="Закрыть">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="mt-4">
+        <textarea id="cite-text" readonly rows="4" class="w-full rounded bg-pageBg border border-borderGray p-3 text-sm font-sans text-gray-800 focus:outline-none"></textarea>
+      </div>
+      <div class="mt-4 flex flex-wrap justify-end gap-2.5">
+        <button type="button" onclick="copyCitation()" class="px-4 py-2 rounded bg-burgundy hover:bg-burgundyHover text-white text-sm font-semibold transition-colors">
+          Скопировать ссылку
+        </button>
+        <button type="button" onclick="closeCiteModal()" class="px-4 py-2 rounded bg-gray-100 hover:bg-gray-200 text-gray-800 text-sm font-medium transition-colors">
+          Закрыть
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Всплывающее уведомление (Toast) -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden bg-navy text-white text-sm px-4 py-2.5 rounded-lg shadow-lg border border-white/15 no-print"></div>
+
+  <script>
+    // База публикаций выпуска № 11 (2024)
+    const ARTICLES = [
+      {
+        id: 'lab14',
+        rubric: 'Историко-документальные исследования',
+        title: '«Феномен Лаборатории № 14»: гематологическая аномалия 1943 года и скрытый механизм операции «Чечевица»',
+        author: 'А. В. Корнилов',
+        authorBio: 'А. В. Корнилов, к. и. н., старший научный сотрудник Центра изучения ведомственных архивов',
+        pages: '42–58',
+        udk: '94(47).084.8:612.11',
+        doi: '10.31857/S2411894X20241104',
+        received: '14.03.2024',
+        accepted: '29.05.2024',
+        views: '4 812',
+        downloads: '619',
+        abstract:
+          'В статье на основе рассекреченных описей ведомственных фондов 1943–1944 гг. рассматривается деятельность закрытой Лаборатории № 14 при Институте экспериментальной гематологии НКЗ СССР в Тбилиси. Анализируется влияние серологических отчётов лета 1943 г. и трофейных материалов ведомства «Аненербе» на выработку управленческих решений руководства НКВД СССР при подготовке операции «Чечевица», а также аппаратные факторы, определившие единый территориальный масштаб выселения населения ЧИАССР.',
+        keywords: [
+          'Лаборатория № 14',
+          'операция «Чечевица»',
+          'НКЗ СССР',
+          'серологическое картирование',
+          'Аненербе',
+          'ЧИАССР',
+          'рассекреченные архивы',
+        ],
+        bodyHtml: `
+          <p>В начале 1943 года при закрытом Институте экспериментальной гематологии НКЗ СССР в Тбилиси работала так называемая <strong>Лаборатория № 14</strong>. Официально группа занималась стандартизацией донорской крови для Закавказского фронта, однако в рассекреченных описях сохранились следы параллельного проекта — массового серологического картирования призывников Северного Кавказа.</p>
+
+          <h2>Находка, напугавшая Кремль</h2>
+          <p>В августе 1943 года руководитель группы профессор Г. М. Самойлов направил в Москву закрытую докладную записку. При анализе нескольких тысяч образцов крови призывников из Ингушетии исследователи зафиксировали статистически невероятную картину: почти абсолютную однородность белковых и иммунологических маркеров, указывавшую на многовековую генетическую изоляцию без сторонних примесей. То, что современные генетики описывают как экстремально высокую концентрацию одной древней <strong>гаплогруппы</strong> (свыше 85–90% по мужской линии), в терминологии 1943 года было названо «абсолютной серологической чистотой популяции».</p>
+          <p>Сама по себе лабораторная аномалия осталась бы сугубо академическим курьёзом, если бы не совпала по времени с разбором трофейных бумаг немецкого ведомства <strong>«Аненербе»</strong>, захваченных после отступления вермахта с Северного Кавказа. В этих документах нацистские антропологи напрямую связывали горные популяции Кавказа с поисками «исходного арийского генетического ядра».</p>
+          <p>Когда два доклада легли на один стол в руководстве НКВД, сработала классическая паранойя военного времени. В верхах решили, что столь «идеально чистый» с точки зрения расовых теорий Берлина народ станет для немецкой разведки приоритетной целью. Страх был сугубо прагматическим: в Кремле всерьёз опасались, что нацисты смогут сыграть на идее «общей крови и избранности», завербовать подполье в стратегическом тылу и использовать его для разрушения СССР изнутри — через саботаж нефтяных магистралей и открытие кавказского направления.</p>
+
+          <h2>Почему под указ попали и чеченцы</h2>
+          <p>Самый острый вопрос, встававший перед планировщиками в конце 1943 года, касался масштаба выселения. По данным той же Лаборатории № 14, у чеченцев генетическая картина была заметно более мозаичной и разнообразной, поэтому исходная «гематологическая» причина к ним напрямую не относилась. Тем не менее в итоговом постановлении оба народа оказались объединены в одну операцию. В оперативных справках штаба фигурировали две сугубо аппаратные причины такого решения:</p>
+          <ul>
+            <li><strong>Необходимость полного прикрытия.</strong> Выселение исключительно ингушей при сохранении статуса республики мгновенно выдало бы немецкой и союзной разведкам истинный мотив Москвы — стало бы очевидно, что Кремль обнаружил и испугался той самой антропологической аномалии. Чтобы навсегда похоронить отчёт Лаборатории № 14 под грифом «Особой важности», операцию требовалось подать как стандартную военно-политическую зачистку целого региона.</li>
+            <li><strong>Неразделимость ЧИАССР на местности.</strong> Чечено-Ингушская АССР была единым административным организмом с общими дорогами, смешанными районами, теснейшими родственными связями и единым культурно-языковым пространством. В аналитической записке НКВД прямо указывалось, что попытка «хирургически» вывезти один народ, оставив рядом ближайших соседей и братьев по языку, гарантированно вызовет мгновенное вооружённое восстание в горах и сорвёт всю операцию.</li>
+          </ul>
+          <p>В результате секретная лабораторная папка была запечатана, сама Лаборатория № 14 расформирована весной 1944 года, а на поверхность вышла единая официальная политическая формулировка, навсегда скрывшая то, что началось с нескольких пробирок в тбилисском подвале.</p>
+        `,
+        sources: [
+          'ГАРФ. Ф. Р-9401 (Секретариат НКВД–МВД СССР). Оп. 2. Д. 64. Л. 112–118. Сводная аналитическая справка по материалам закрытых медицинских комиссий Закавказского округа (август–октябрь 1943 г.).',
+          'ГАРФ. Ф. Р-8009 (Народный комиссариат здравоохранения СССР). Оп. 19. Д. 412. Л. 3–27. Отчёт о работе специальной серологической группы № 14 при Институте экспериментальной гематологии в г. Тбилиси за 1943 г.',
+          'РГВА. Ф. 1372к (Трофейные документы германских научно-исследовательских учреждений). Оп. 1. Д. 89. Переводы докладных записок антропологической группы «Аненербе» по Северному Кавказу (1942–1943 гг.).',
+          'Органы государственной безопасности СССР в Великой Отечественной войне: сборник документов. Т. 4. Кн. 2. — М.: Русь, 2008. — 712 с.',
+          'Бугай Н. Ф. Л. Берия — И. Сталину: «Согласно Вашему указанию...». — М.: АИРО-XX, 1995. — 319 с.',
+        ],
+      },
+      {
+        id: 'morozova',
+        rubric: 'Военная история и радиоразведка',
+        title: 'Береговые радиоперехваты в Причерноморье осенью 1942 года: организация постов наблюдения и шифрсвязи',
+        author: 'Е. С. Морозова',
+        authorBio: 'Е. С. Морозова, д. и. н., профессор кафедры новейшей отечественной истории',
+        pages: '7–21',
+        udk: '94(47).084.8:621.396',
+        doi: '10.31857/S2411894X20241101',
+        received: '18.01.2024',
+        accepted: '11.04.2024',
+        views: '1 340',
+        downloads: '184',
+        abstract:
+          'На материалах оперативных журналов Черноморского флота исследуется развёртывание сети береговых постов радиоперехвата на участке Туапсе — Поти в сентябре–ноябре 1942 года. Рассмотрены вопросы комплектования расчётов, устойчивости шифрсвязи и взаимодействия с армейскими штабами.',
+        keywords: ['Причерноморье', 'радиоперехват', 'Черноморский флот', 'шифрсвязь', '1942 год'],
+        bodyHtml: `
+          <p>К сентябрю 1942 года, после потери основных баз в Крыму и осложнения обстановки под Новороссийском, система берегового радиоконтроля Черноморского флота оказалась перед необходимостью экстренной перестройки. Перенос узлов связи на кавказское побережье сопровождался нехваткой экранированных помещений и перебоями в электроснабжении, что напрямую отражалось на качестве приёма коротковолновых передач противника.</p>
+          <p>Согласно сохранившимся оперативным сводкам штаба флота, в период с 12 сентября по 20 октября 1942 года было развёрнуто одиннадцать выносных пеленгаторных постов в горно-лесистой зоне. Особое внимание уделялось маскировке антенных полей и дублированию проводных линий связи с центральным пунктом обработки дешифрованных донесений в Поти.</p>
+          <p>Введение обновлённых таблиц перекодирования позволило сократить среднее время передачи срочных сводок о движении морских конвоев противника с 45 до 18 минут. Тем не менее кадровый дефицит подготовленных радистов-слухачей со знанием немецкой и румынской радиотерминологии оставался острой проблемой вплоть до весны 1943 года.</p>
+        `,
+        sources: [
+          'ЦВМА. Ф. 10 (Штаб Черноморского флота). Оп. 4. Д. 219. Журнал боевых действий узла связи за сентябрь–ноябрь 1942 г.',
+          'РГАВМФ. Ф. Р-1877. Оп. 9. Д. 54. Доклад о состоянии береговых постов наблюдения и связи.',
+        ],
+      },
+      {
+        id: 'gromov',
+        rubric: 'История промышленности и науки',
+        title: 'Эвакуация оптико-механических мастерских Ленинграда в 1941–1942 гг.: логистика и кадровый дефицит',
+        author: 'П. И. Громов',
+        authorBio: 'П. И. Громов, к. и. н., доцент Института истории науки и техники',
+        pages: '22–41',
+        udk: '94(470.23):681.7',
+        doi: '10.31857/S2411894X20241102',
+        received: '02.02.2024',
+        accepted: '19.04.2024',
+        views: '1 128',
+        downloads: '152',
+        abstract:
+          'Статья посвящена малоизученным аспектам вывоза прецизионного оптического оборудования из Ленинграда на Урал и в Поволжье в первый год войны. Проанализированы графики эшелонов, сохранность делительных машин и меры по ускоренной подготовке рабочих-оптиков на новых площадках.',
+        keywords: ['Ленинград', 'эвакуация', 'оптико-механическая промышленность', 'Урал', 'кадры'],
+        bodyHtml: `
+          <p>Вывоз предприятий точной оптики из Ленинграда летом и осенью 1941 года представлял собой одну из наиболее сложных инженерно-транспортных задач начального периода войны. В отличие от тяжёлого машиностроения, шлифовальные станки, контрольные интерферометры и запасы оптического стекла требовали специальной амортизирующей упаковки и строгого температурного режима.</p>
+          <p>По отчётам уполномоченных Наркомата вооружения, к ноябрю 1941 года удалось перебросить около 64% уникального парка делительных машин. Остальная часть оборудования была законсервирована на месте либо использовалась для ремонта артиллерийских прицелов непосредственно в условиях блокадного города.</p>
+          <p>На новых площадках в Йошкар-Оле и Свердловской области запуск серийного производства сдерживался не столько монтажом станков, сколько нехваткой мастеров-сборщиков высших разрядов. Решением проблемы стало создание ускоренных двухмесячных курсов при заводских лабораториях с прикреплением учеников к эвакуированным ленинградским специалистам.</p>
+        `,
+        sources: [
+          'РГАЭ. Ф. 8157 (Наркомат вооружения СССР). Оп. 1. Д. 614. Сводка о ходе эвакуации оптических заводов.',
+          'ЦГА СПб. Ф. 7384. Оп. 36. Д. 102. Акты приёма-передачи оборудования мастерских в 1941 г.',
+        ],
+      },
+      {
+        id: 'tikhonov',
+        rubric: 'Тыловое обеспечение войск',
+        title: 'Стандартизация полевых продовольственных рационов Красной армии в высокогорных районах Закавказья (1942–1943)',
+        author: 'Д. Н. Тихонов',
+        authorBio: 'Д. Н. Тихонов, к. и. н., ведущий специалист Военно-медицинского архива',
+        pages: '59–74',
+        udk: '94(47).084.8:355.65',
+        doi: '10.31857/S2411894X20241105',
+        received: '21.03.2024',
+        accepted: '03.06.2024',
+        views: '892',
+        downloads: '107',
+        abstract:
+          'В исследовании рассматривается пересмотр норм продовольственного снабжения горнострелковых подразделений Закавказского фронта. Особое внимание уделено внедрению концентрированных продуктов, витаминных добавок и решению проблем вьючной доставки на перевалы.',
+        keywords: ['Закавказский фронт', 'горнострелковые части', 'продовольственное снабжение', 'высокогорье'],
+        bodyHtml: `
+          <p>Боевые действия на перевалах Главного Кавказского хребта в 1942 году выявили непригодность стандартного общевойскового пайка для подразделений, действовавших на высотах свыше 2 500 метров. Низкая температура кипения воды, дефицит топлива и невозможность подвоза полевых кухонь вынуждали тыловые службы искать новые формы концентрированного питания.</p>
+          <p>Осенью 1942 года санитарно-гигиеническим отделом Закавказского фронта совместно с пищевыми институтами были разработаны временные высокогорные нормы. В рацион включили прессованные брикеты из каши с повышенным содержанием жиров, сушёный творог, шоколад и хвойный экстракт для профилактики авитаминоза.</p>
+          <p>Анализ медицинских отчётов за зиму 1942–1943 годов подтвердил, что переход на адаптированный рацион позволил снизить долю алиментарных расстройств и обморожений в горных отрядах почти на треть по сравнению с осенним периодом.</p>
+        `,
+        sources: [
+          'ЦАМО РФ. Ф. 47 (Управление Закавказского фронта). Оп. 1063. Д. 318. Ведомости продовольственного снабжения горных частей.',
+          'Филиал ЦАМО (Архив военно-медицинских документов). Ф. 1. Оп. 1421. Д. 87.',
+        ],
+      },
+      {
+        id: 'belyaeva',
+        rubric: 'Ведомственные экспедиции',
+        title: 'Засекреченные геодезические экспедиции Наркомзема на Южном Урале в предвоенный период (1938–1940)',
+        author: 'О. В. Беляева',
+        authorBio: 'О. В. Беляева, к. г. н., старший научный сотрудник Архива картографии',
+        pages: '75–92',
+        udk: '912.43(470.5)"1938/1940"',
+        doi: '10.31857/S2411894X20241106',
+        received: '05.04.2024',
+        accepted: '14.06.2024',
+        views: '974',
+        downloads: '131',
+        abstract:
+          'Освещается работа закрытых топографо-геодезических партий Наркомзема СССР на территории Южного Урала накануне Великой Отечественной войны. Показана связь между обновлением крупномасштабных карт и проектированием дублирующих промышленных узлов.',
+        keywords: ['Южный Урал', 'геодезия', 'Наркомзем', 'картография', '1938–1940'],
+        bodyHtml: `
+          <p>В 1938–1940 годах на территории Челябинской области и Башкирской АССР действовали сводные геодезические партии, формально числившиеся за земельно-устроительными трестами Наркомзема. Фактически их задачей являлась ускоренная триангуляция и составление карт масштаба 1:25 000 для районов перспективного оборонного строительства.</p>
+          <p>Полевые журналы и отчёты начальников партий свидетельствуют о жёстком режиме секретности: готовые планшеты пересылались фельдъегерской связью, а часть опорных пунктов наносилась на рабочие схемы под условными номерами без привязки к местным топонимам.</p>
+          <p>Созданная к весне 1941 года опорная геодезическая сеть оказалась критически востребованной уже во втором полугодии 1941 года, позволив в сжатые сроки привязать к местности десятки эвакуированных заводов и подъездных железнодорожных веток.</p>
+        `,
+        sources: [
+          'РГАЭ. Ф. 7486 (Наркомат земледелия СССР). Оп. 7. Д. 942. Отчёты уральских топографических партий.',
+          'ОГАЧО. Ф. Р-274. Оп. 3. Д. 115. Переписка по отводу участков специального назначения.',
+        ],
+      },
+      {
+        id: 'sokolov',
+        rubric: 'Охрана коммуникаций',
+        title: 'Ведомственная переписка по охране железнодорожных узлов Северо-Кавказской магистрали в 1943 году',
+        author: 'В. К. Соколов',
+        authorBio: 'В. К. Соколов, к. и. н., научный сотрудник Центра изучения ведомственных архивов',
+        pages: '93–110',
+        udk: '94(470.6):656.2',
+        doi: '10.31857/S2411894X20241107',
+        received: '12.04.2024',
+        accepted: '21.06.2024',
+        views: '1 516',
+        downloads: '204',
+        abstract:
+          'В статье вводится в научный оборот комплекс ведомственных директив НКПС и войск НКВД по охране железнодорожных сооружений Северо-Кавказской магистрали после освобождения региона. Рассмотрены меры по разминированию мостов и усилению пропускного режима на узловых станциях.',
+        keywords: ['Северо-Кавказская железная дорога', 'НКПС', 'охрана коммуникаций', '1943 год'],
+        bodyHtml: `
+          <p>После отступления немецких войск с Северного Кавказа в начале 1943 года восстановление и охрана Северо-Кавказской железной дороги приобрели первостепенное значение для снабжения наступающих армий и вывоза нефти. Значительная часть искусственных сооружений — мостов, водокачек и депо — была разрушена либо заминирована зарядами замедленного действия.</p>
+          <p>Анализ совместной переписки управления дороги и штаба войск НКВД по охране железных дорог показывает, что к маю 1943 года была выстроена трёхуровневая система контроля: стационарные гарнизоны на крупных мостах, подвижные бронедрезины на перегонах и оперативные группы проверки документов на узловых станциях Армавир, Минеральные Воды и Гудермес.</p>
+          <p>Несмотря на нехватку личного состава и частые налёты авиации противника на ключевые развязки, принятые меры обеспечили бесперебойный пропуск воинских эшелонов в период летней кампании 1943 года.</p>
+        `,
+        sources: [
+          'РГВА. Ф. 38261 (Главное управление войск НКВД по охране железных дорог). Оп. 1. Д. 408.',
+          'ГАРФ. Ф. Р-9401. Оп. 1. Д. 1872. Директивы по усилению охраны Северо-Кавказской магистрали.',
+        ],
+      },
+      {
+        id: 'rudnev',
+        rubric: 'Специальная подготовка кадров',
+        title: 'Проблемы криптографической подготовки младшего офицерского состава в 1941–1944 гг.',
+        author: 'С. А. Руднев',
+        authorBio: 'С. А. Руднев, к. и. н., старший преподаватель кафедры источниковедения',
+        pages: '111–128',
+        udk: '94(47).084.8:003.26',
+        doi: '10.31857/S2411894X20241108',
+        received: '19.04.2024',
+        accepted: '28.06.2024',
+        views: '1 205',
+        downloads: '169',
+        abstract:
+          'Исследуется эволюция учебных программ краткосрочных курсов шифровальных работников РККА в годы Великой Отечественной войны. На основе инспекторских актов проанализированы типичные нарушения режима работы с кодовыми таблицами и меры по их устранению.',
+        keywords: ['криптография', 'шифровальная служба', 'РККА', 'офицерские курсы', '1941–1944'],
+        bodyHtml: `
+          <p>Резкий рост численности действующей армии в 1941 году потребовал многократного увеличения числа подготовленных шифровальщиков в звене «дивизия — полк». Переход на сокращённые сроки обучения привёл к тому, что выпускники первых военных наборов нередко допускали процедурные ошибки при смене ключей и передаче однотипных донесений.</p>
+          <p>В инспекторских проверках 8-го управления Генерального штаба за 1942–1943 годы отмечалось, что основной причиной компрометации переговорных таблиц являлось не техническое несовершенство шифров, а повторное использование ключевых групп в условиях дефицита времени.</p>
+          <p>К 1944 году учебные программы курсов были существенно переработаны: увеличена доля практических тренировок в условиях, приближенных к боевой обстановке, и введён обязательный экзамен по правилам уничтожения секретной документации при угрозе окружения.</p>
+        `,
+        sources: [
+          'ЦАМО РФ. Ф. 28 (Документы шифровальных органов). Оп. 11627. Д. 91. Учебные планы курсов подготовки.',
+          'Вестник архивиста. 2019. № 3. С. 144–156.',
+        ],
+      },
+    ];
+
+    // Архив прошлых выпусков (№ 10 — № 1)
+    const PAST_ISSUES = [
+      { num: 10, year: 2023, theme: 'Эвакуация научных учреждений и оборонные лаборатории 1941–1945 гг.', articlesCount: 8 },
+      { num: 9, year: 2022, theme: 'Ведомственная статистика и демографические отчёты 1930–1940-х годов', articlesCount: 7 },
+      { num: 8, year: 2021, theme: 'Трофейные фонды и послевоенная репатриация архивных коллекций', articlesCount: 9 },
+      { num: 7, year: 2020, theme: 'Транспортные магистрали и мобилизационная логистика СССР', articlesCount: 6 },
+      { num: 6, year: 2019, theme: 'Закрытые медицинские и санитарные экспедиции предвоенного десятилетия', articlesCount: 7 },
+      { num: 5, year: 2018, theme: 'Источниковедение ведомственной переписки НКВД и НКГБ', articlesCount: 8 },
+      { num: 4, year: 2017, theme: 'Радиоразведка, связь и криптография в локальных конфликтах XX века', articlesCount: 6 },
+      { num: 3, year: 2016, theme: 'Кавказское направление в документах 1942–1944 гг.', articlesCount: 7 },
+      { num: 2, year: 2015, theme: 'Архивы промышленных наркоматов: рассекреченные описи', articlesCount: 6 },
+      { num: 1, year: 2015, theme: 'Методология работы с фондами ограниченного доступа', articlesCount: 5 },
+    ];
+
+    // Редколлегия
+    const EDITORIAL_BOARD = [
+      { name: 'В. П. Захаров', degree: 'д. и. н., профессор', role: 'Главный редактор', org: 'Центр изучения ведомственных архивов, Москва' },
+      { name: 'Е. С. Морозова', degree: 'д. и. н., профессор', role: 'Заместитель главного редактора', org: 'Кафедра новейшей отечественной истории, Москва' },
+      { name: 'И. А. Лебедев', degree: 'д. и. н.', role: 'Ответственный секретарь', org: 'Институт архивного источниковедения, Санкт-Петербург' },
+      { name: 'М. Г. Старостин', degree: 'д. и. н., профессор', role: 'Член редколлегии', org: 'Уральский историко-архивный центр, Екатеринбург' },
+      { name: 'Н. В. Крылова', degree: 'д. и. н.', role: 'Член редколлегии', org: 'Отдел истории науки и техники, Москва' },
+      { name: 'А. С. Демидов', degree: 'д. ю. н., профессор', role: 'Член редколлегии', org: 'Сектор истории государственных учреждений, Москва' },
+    ];
+
+    let currentState = {
+      view: 'article',
+      articleId: 'lab14',
+      searchQuery: '',
+    };
+
+    function getArticleById(id) {
+      return ARTICLES.find((a) => a.id === id) || ARTICLES[0];
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2800);
+    }
+
+    function copyTextToClipboard(text, successMsg) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast(successMsg);
+      } catch (err) {
+        showToast('Не удалось скопировать автоматически — выделите текст вручную');
+      }
+    }
+
+    function updateActiveNav() {
+      document.querySelectorAll('.nav-btn').forEach((btn) => {
+        btn.classList.remove('bg-burgundy', 'text-white');
+        btn.classList.add('text-gray-200');
+      });
+      if (currentState.view === 'issue') {
+        const el = document.getElementById('nav-issue');
+        el.classList.add('bg-burgundy', 'text-white');
+      } else if (currentState.view === 'archive') {
+        const el = document.getElementById('nav-archive');
+        el.classList.add('bg-burgundy', 'text-white');
+      } else if (currentState.view === 'editorial') {
+        const el = document.getElementById('nav-editorial');
+        el.classList.add('bg-burgundy', 'text-white');
+      }
+    }
+
+    function renderBreadcrumbs() {
+      const bc = document.getElementById('breadcrumbs');
+      if (currentState.view === 'article') {
+        const art = getArticleById(currentState.articleId);
+        bc.innerHTML = `
+          <button type="button" onclick="navigateTo('issue')" class="hover:text-navy hover:underline">Главная</button>
+          <span>/</span>
+          <button type="button" onclick="navigateTo('issue')" class="hover:text-navy hover:underline">Выпуск № 11 (2024)</button>
+          <span>/</span>
+          <span class="text-navy font-medium">${art.rubric}</span>
+        `;
+      } else if (currentState.view === 'issue') {
+        bc.innerHTML = `
+          <button type="button" onclick="navigateTo('issue')" class="hover:text-navy hover:underline">Главная</button>
+          <span>/</span>
+          <span class="text-navy font-medium">Выпуск № 11 (2024)</span>
+        `;
+      } else if (currentState.view === 'archive') {
+        bc.innerHTML = `
+          <button type="button" onclick="navigateTo('issue')" class="hover:text-navy hover:underline">Главная</button>
+          <span>/</span>
+          <span class="text-navy font-medium">Архив номеров</span>
+        `;
+      } else if (currentState.view === 'editorial') {
+        bc.innerHTML = `
+          <button type="button" onclick="navigateTo('issue')" class="hover:text-navy hover:underline">Главная</button>
+          <span>/</span>
+          <span class="text-navy font-medium">Редколлегия и контакты</span>
+        `;
+      }
+    }
+
+    function renderSidebar() {
+      const list = document.getElementById('sidebar-articles');
+      list.innerHTML = ARTICLES.map((art) => {
+        const isCurrent = currentState.view === 'article' && currentState.articleId === art.id;
+        return `
+          <li class="py-2.5 first:pt-0 last:pb-0">
+            <button type="button" onclick="navigateTo('article', '${art.id}')" class="text-left w-full group">
+              <div class="text-xs text-gray-500 flex items-center justify-between gap-2">
+                <span class="font-medium ${isCurrent ? 'text-burgundy' : 'text-gray-600'}">${art.author}</span>
+                <span class="shrink-0">с. ${art.pages}</span>
+              </div>
+              <div class="font-serif text-sm mt-0.5 leading-snug ${isCurrent ? 'text-burgundy font-bold' : 'text-navy group-hover:text-burgundy'} transition-colors">
+                ${art.title}
+              </div>
+            </button>
+          </li>
+        `;
+      }).join('');
+
+      const popular = [ARTICLES[0], ARTICLES[5], ARTICLES[1], ARTICLES[6]];
+      const popList = document.getElementById('sidebar-popular');
+      popList.innerHTML = popular.map((art, idx) => `
+        <li class="flex items-start gap-2.5">
+          <span class="shrink-0 w-5 h-5 rounded bg-pageBg border border-borderGray text-xs font-bold text-navy flex items-center justify-center mt-0.5">${idx + 1}</span>
+          <button type="button" onclick="navigateTo('article', '${art.id}')" class="text-left group">
+            <div class="font-serif text-xs sm:text-sm text-navy group-hover:text-burgundy leading-snug transition-colors">
+              ${art.title}
+            </div>
+            <div class="text-[11px] text-gray-500 mt-0.5">${art.author} · ${art.views} просм.</div>
+          </button>
+        </li>
+      `).join('');
+    }
+
+    function renderArticleView(articleId) {
+      const art = getArticleById(articleId);
+      document.title = `${art.title} — Архивы XX века: наука и госбезопасность`;
+
+      const keywordsHtml = art.keywords
+        .map((kw) => `<span class="px-2 py-0.5 rounded bg-pageBg border border-borderGray text-xs text-gray-700">${kw}</span>`)
+        .join('');
+
+      const sourcesHtml = art.sources
+        .map((src, idx) => `<li class="text-sm text-gray-700 leading-relaxed"><span class="text-gray-400 mr-1.5">${idx + 1}.</span>${src}</li>`)
+        .join('');
+
+      document.getElementById('main-content').innerHTML = `
+        <article class="bg-white border border-borderGray rounded-lg p-5 sm:p-8 shadow-sm print-card">
+          <div class="hidden print-header-only">
+            Альманах «Архивы XX века: наука и госбезопасность» · ISSN 2411-894X · Вып. 11 (2024), с. ${art.pages} · DOI: ${art.doi}
+          </div>
+
+          <!-- Рубрика -->
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <span class="inline-block px-2.5 py-1 rounded bg-burgundy/10 text-burgundy text-xs font-semibold uppercase tracking-wide">
+              ${art.rubric}
+            </span>
+            <span class="text-xs text-gray-500">Открытый доступ · CC BY 4.0</span>
+          </div>
+
+          <!-- Заголовок -->
+          <h1 class="font-serif text-xl sm:text-2xl md:text-[1.75rem] font-bold text-navy leading-snug">
+            ${art.title}
+          </h1>
+
+          <!-- Автор -->
+          <div class="mt-3.5 text-sm sm:text-base font-medium text-gray-800">
+            ${art.authorBio}
+          </div>
+
+          <!-- Метаданные -->
+          <div class="mt-4 pt-3.5 pb-3.5 border-y border-borderGray text-xs text-gray-600 space-y-1.5">
+            <div>
+              <strong class="text-navy">Издание:</strong> Альманах «Архивы XX века: наука и госбезопасность», вып. 11, с. ${art.pages}
+            </div>
+            <div class="flex flex-wrap gap-x-4 gap-y-1">
+              <span><strong class="text-navy">УДК:</strong> ${art.udk}</span>
+              <span><strong class="text-navy">DOI:</strong> ${art.doi}</span>
+            </div>
+            <div class="flex flex-wrap gap-x-4 gap-y-1">
+              <span>Поступила: ${art.received}</span>
+              <span>Принята к печати: ${art.accepted}</span>
+              <span>Просмотров: ${art.views}</span>
+              <span>Скачиваний PDF: ${art.downloads}</span>
+            </div>
+          </div>
+
+          <!-- Кнопки действий (верхние для удобства с телефона) -->
+          <div class="mt-4 flex flex-wrap gap-2 no-print">
+            <button type="button" onclick="openCiteModal('${art.id}')" class="px-3.5 py-2 rounded bg-navy hover:bg-navyDark text-white text-xs sm:text-sm font-medium transition-colors flex items-center gap-1.5">
+              <span>Цитировать (ГОСТ)</span>
+            </button>
+            <button type="button" onclick="window.print()" class="px-3.5 py-2 rounded bg-burgundy hover:bg-burgundyHover text-white text-xs sm:text-sm font-medium transition-colors flex items-center gap-1.5">
+              <span>Скачать PDF / Печать</span>
+            </button>
+            <button type="button" onclick="shareArticleLink('${art.id}')" class="px-3.5 py-2 rounded bg-pageBg hover:bg-gray-200 border border-borderGray text-navy text-xs sm:text-sm font-medium transition-colors flex items-center gap-1.5">
+              <span>Поделиться ссылкой</span>
+            </button>
+          </div>
+
+          <!-- Аннотация и ключевые слова -->
+          <div class="mt-6 bg-pageBg border-l-4 border-navy rounded-r p-4 sm:p-5">
+            <div class="text-xs uppercase tracking-wider font-bold text-navy mb-1.5">Аннотация</div>
+            <p class="text-sm text-gray-700 leading-relaxed">${art.abstract}</p>
+            <div class="mt-3 pt-3 border-t border-borderGray/80">
+              <div class="text-xs font-bold text-navy mb-1.5">Ключевые слова:</div>
+              <div class="flex flex-wrap gap-1.5">${keywordsHtml}</div>
+            </div>
+          </div>
+
+          <!-- Основной текст статьи -->
+          <div class="mt-6 article-prose">
+            ${art.bodyHtml}
+          </div>
+
+          <!-- Архивные источники и литература -->
+          <div class="mt-8 pt-6 border-t border-borderGray">
+            <h2 class="font-serif text-lg font-bold text-navy mb-3">
+              Архивные источники и литература
+            </h2>
+            <ol class="space-y-2">
+              ${sourcesHtml}
+            </ol>
+          </div>
+
+          <!-- Нижние кнопки действий -->
+          <div class="mt-7 pt-5 border-t border-borderGray flex flex-wrap items-center justify-between gap-3 no-print">
+            <div class="flex flex-wrap gap-2">
+              <button type="button" onclick="openCiteModal('${art.id}')" class="px-3.5 py-2 rounded bg-navy hover:bg-navyDark text-white text-xs sm:text-sm font-medium transition-colors">
+                Цитировать (ГОСТ)
+              </button>
+              <button type="button" onclick="window.print()" class="px-3.5 py-2 rounded bg-burgundy hover:bg-burgundyHover text-white text-xs sm:text-sm font-medium transition-colors">
+                Скачать PDF / Печать
+              </button>
+              <button type="button" onclick="shareArticleLink('${art.id}')" class="px-3.5 py-2 rounded bg-pageBg hover:bg-gray-200 border border-borderGray text-navy text-xs sm:text-sm font-medium transition-colors">
+                Поделиться ссылкой
+              </button>
+            </div>
+            <button type="button" onclick="navigateTo('issue')" class="text-xs sm:text-sm font-semibold text-burgundy hover:underline">
+              ← Ко всем статьям выпуска
+            </button>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderIssueView(query = '') {
+      document.title = 'Выпуск № 11 (2024) — Архивы XX века: наука и госбезопасность';
+      const q = query.trim().toLowerCase();
+      const filtered = q
+        ? ARTICLES.filter((a) =>
+            [a.title, a.author, a.rubric, a.udk, a.abstract, ...a.keywords].join(' ').toLowerCase().includes(q)
+          )
+        : ARTICLES;
+
+      const itemsHtml = filtered.length
+        ? filtered
+            .map(
+              (art) => `
+          <div class="py-5 first:pt-2 last:pb-0">
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-gray-500">
+              <span class="font-semibold text-burgundy uppercase tracking-wide">${art.rubric}</span>
+              <span>с. ${art.pages} · УДК ${art.udk}</span>
+            </div>
+            <h2 class="mt-1.5">
+              <button type="button" onclick="navigateTo('article', '${art.id}')" class="text-left font-serif text-lg font-bold text-navy hover:text-burgundy leading-snug transition-colors">
+                ${art.title}
+              </button>
+            </h2>
+            <div class="mt-1 text-sm font-medium text-gray-700">${art.authorBio}</div>
+            <p class="mt-2 text-sm text-gray-600 leading-relaxed line-clamp-3">${art.abstract}</p>
+            <div class="mt-3 flex flex-wrap items-center gap-4 text-xs text-gray-500">
+              <button type="button" onclick="navigateTo('article', '${art.id}')" class="font-semibold text-navy hover:text-burgundy">
+                Читать полный текст →
+              </button>
+              <span>DOI: ${art.doi}</span>
+              <span>Просмотров: ${art.views}</span>
+            </div>
+          </div>
+        `
+            )
+            .join('')
+        : `<div class="py-10 text-center text-sm text-gray-500">По запросу «${query}» материалов в выпуске № 11 не найдено.</div>`;
+
+      document.getElementById('main-content').innerHTML = `
+        <div class="bg-white border border-borderGray rounded-lg p-5 sm:p-8 shadow-sm">
+          <div class="pb-4 border-b border-borderGray">
+            <div class="text-xs uppercase tracking-wider text-burgundy font-semibold">Оглавление номера</div>
+            <h1 class="font-serif text-2xl font-bold text-navy mt-1">
+              Выпуск № 11 (2024)
+            </h1>
+            <p class="text-sm text-gray-600 mt-1.5">
+              ${q ? `Результаты поиска по запросу «${query}»: найдено ${filtered.length}` : `Всего публикаций в выпуске: ${ARTICLES.length} · Открытый доступ`}
+            </p>
+          </div>
+          <div class="divide-y divide-borderGray mt-2">
+            ${itemsHtml}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderArchiveView() {
+      document.title = 'Архив номеров — Архивы XX века: наука и госбезопасность';
+      const cardsHtml = PAST_ISSUES.map(
+        (iss) => `
+        <div class="border border-borderGray rounded-lg p-4 hover:border-navy/40 transition-colors bg-pageBg/40 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs text-gray-500">
+              <span class="font-bold text-navy">Выпуск № ${iss.num} (${iss.year})</span>
+              <span>${iss.articlesCount} ст.</span>
+            </div>
+            <p class="font-serif text-sm text-gray-800 mt-2 leading-snug">${iss.theme}</p>
+          </div>
+          <button type="button" onclick="showArchiveNotice(${iss.num}, ${iss.year})" class="mt-3 text-left text-xs font-semibold text-burgundy hover:underline">
+            Сведения о доступе →
+          </button>
+        </div>
+      `
+      ).join('');
+
+      document.getElementById('main-content').innerHTML = `
+        <div class="bg-white border border-borderGray rounded-lg p-5 sm:p-8 shadow-sm">
+          <div class="pb-4 border-b border-borderGray">
+            <div class="text-xs uppercase tracking-wider text-burgundy font-semibold">Репозиторий издания</div>
+            <h1 class="font-serif text-2xl font-bold text-navy mt-1">Архив номеров (2015–2024)</h1>
+            <p class="text-sm text-gray-600 mt-1.5">
+              Полные тексты текущего выпуска № 11 (2024) размещены в открытом доступе.
+            </p>
+          </div>
+
+          <div id="archive-notice" class="hidden mt-4 p-4 rounded bg-navy/5 border border-navy/20 text-sm text-navy"></div>
+
+          <div class="mt-5 p-4 rounded-lg border-2 border-burgundy/30 bg-burgundy/5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+            <div>
+              <div class="text-xs font-bold uppercase text-burgundy">Открытый доступ</div>
+              <div class="font-serif text-base font-bold text-navy">Выпуск № 11 (2024) — 7 публикаций</div>
+            </div>
+            <button type="button" onclick="navigateTo('issue')" class="px-4 py-2 rounded bg-burgundy hover:bg-burgundyHover text-white text-xs sm:text-sm font-semibold transition-colors shrink-0">
+              Открыть выпуск
+            </button>
+          </div>
+
+          <div class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            ${cardsHtml}
+          </div>
+        </div>
+      `;
+    }
+
+    function showArchiveNotice(num, year) {
+      const box = document.getElementById('archive-notice');
+      box.innerHTML = `<strong>Выпуск № ${num} (${year}):</strong> оцифрованный полный текст архивного выпуска доступен по институциональной библиотечной подписке или в читальном зале Центра изучения ведомственных архивов. Свободный открытый доступ в сети действует для текущего Выпуска № 11 (2024).`;
+      box.classList.remove('hidden');
+      box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function renderEditorialView() {
+      document.title = 'Редколлегия — Архивы XX века: наука и госбезопасность';
+      const membersHtml = EDITORIAL_BOARD.map(
+        (m) => `
+        <div class="py-3.5 first:pt-0 last:pb-0">
+          <div class="font-serif text-base font-bold text-navy">${m.name} <span class="font-sans text-sm font-normal text-gray-600">(${m.degree})</span></div>
+          <div class="text-xs font-semibold text-burgundy mt-0.5">${m.role}</div>
+          <div class="text-xs text-gray-500 mt-0.5">${m.org}</div>
+        </div>
+      `
+      ).join('');
+
+      document.getElementById('main-content').innerHTML = `
+        <div class="bg-white border border-borderGray rounded-lg p-5 sm:p-8 shadow-sm">
+          <div class="pb-4 border-b border-borderGray">
+            <div class="text-xs uppercase tracking-wider text-burgundy font-semibold">О журнале</div>
+            <h1 class="font-serif text-2xl font-bold text-navy mt-1">Редакционная коллегия</h1>
+            <p class="text-sm text-gray-600 mt-1.5">
+              Альманах «Архивы XX века: наука и госбезопасность» публикует результаты архивно-документальных исследований по истории науки, ведомственного управления и государственной безопасности.
+            </p>
+          </div>
+
+          <div class="mt-5 divide-y divide-gray-100">
+            ${membersHtml}
+          </div>
+
+          <div class="mt-6 pt-5 border-t border-borderGray bg-pageBg rounded-lg p-4 text-sm text-gray-700 space-y-1.5">
+            <div class="font-serif font-bold text-navy">Контакты редакции</div>
+            <div><strong>Адрес:</strong> 119017, г. Москва, Большая Пироговская ул., д. 17, стр. 2, Центр изучения ведомственных архивов</div>
+            <div><strong>Электронная почта:</strong> editorial@archives20-journal.ru</div>
+            <div><strong>ISSN:</strong> 2411-894X · Периодичность: 1 раз в год</div>
+          </div>
+        </div>
+      `;
+    }
+
+    function navigateTo(view, articleId = 'lab14') {
+      currentState.view = view;
+      if (view === 'article') {
+        currentState.articleId = articleId;
+        if (window.location.hash !== `#${articleId}`) {
+          history.replaceState(null, '', `#${articleId}`);
+        }
+        renderArticleView(articleId);
+      } else if (view === 'issue') {
+        history.replaceState(null, '', '#issue-11');
+        renderIssueView(currentState.searchQuery);
+      } else if (view === 'archive') {
+        history.replaceState(null, '', '#archive');
+        renderArchiveView();
+      } else if (view === 'editorial') {
+        history.replaceState(null, '', '#editorial');
+        renderEditorialView();
+      }
+      updateActiveNav();
+      renderBreadcrumbs();
+      renderSidebar();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function handleSearchSubmit(event) {
+      event.preventDefault();
+      currentState.searchQuery = document.getElementById('search-input').value;
+      navigateTo('issue');
+    }
+
+    function handleLiveSearch(value) {
+      currentState.searchQuery = value;
+      if (value.trim().length >= 2) {
+        currentState.view = 'issue';
+        renderIssueView(value);
+        updateActiveNav();
+        renderBreadcrumbs();
+      } else if (value.trim().length === 0 && currentState.view === 'issue') {
+        renderIssueView('');
+      }
+    }
+
+    function openCiteModal(articleId) {
+      const art = getArticleById(articleId);
+      const cite = `${art.author} ${art.title} // Архивы XX века: наука и госбезопасность. — 2024. — Вып. 11. — С. ${art.pages}. — DOI: ${art.doi}.`;
+      document.getElementById('cite-text').value = cite;
+      const modal = document.getElementById('cite-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeCiteModal() {
+      const modal = document.getElementById('cite-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function copyCitation() {
+      const text = document.getElementById('cite-text').value;
+      copyTextToClipboard(text, 'Библиографическая ссылка (ГОСТ) скопирована');
+    }
+
+    function shareArticleLink(articleId) {
+      const url = `${window.location.origin}${window.location.pathname}#${articleId}`;
+      copyTextToClipboard(url, 'Ссылка на публикацию скопирована');
+    }
+
+    // Закрытие модалки по клику на фон или Escape
+    document.getElementById('cite-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'cite-modal') closeCiteModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeCiteModal();
+    });
+
+    // Инициализация при загрузке (по умолчанию сразу открывается главная статья lab14)
+    window.addEventListener('DOMContentLoaded', () => {
+      const hash = window.location.hash.replace('#', '');
+      if (hash === 'issue-11') {
+        navigateTo('issue');
+      } else if (hash === 'archive') {
+        navigateTo('archive');
+      } else if (hash === 'editorial') {
+        navigateTo('editorial');
+      } else if (ARTICLES.some((a) => a.id === hash)) {
+        navigateTo('article', hash);
+      } else {
+        navigateTo('article', 'lab14');
+      }
+    });
+  </script>
+</body>
+</html>
+```
